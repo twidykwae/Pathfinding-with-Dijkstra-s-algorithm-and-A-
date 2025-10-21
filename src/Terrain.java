@@ -9,7 +9,7 @@ public class Terrain {
     private int N;
     private int[][] heights;
 
-    private final static boolean linearTravelCost = true;
+    private final static boolean linearTravelCost = false;
 
     public Terrain(int N) {
         this.N = N;
