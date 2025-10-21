@@ -4,7 +4,7 @@ import java.awt.event.KeyEvent;
  * InteractivePathfinderVisualizer visualizes the terrain and the computed
  * path and allows the user to change parameters of the Pathfinder.  Below
  * is a list of commands and what they do.  Note: some of the commands
- * modify the properties of the path finder and some modify the terrain.
+ * modify the properties of the pathfinder and some modify the terrain.
  *
  * Command        Action                                      Terrain
  * C              clear path
