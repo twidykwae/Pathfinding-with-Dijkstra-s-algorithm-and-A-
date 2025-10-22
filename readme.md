@@ -1,12 +1,12 @@
 # P04_Pathfinding
  
 # Author
-|                                   |          |
-|-----------------------------------|----------|
-| Name                              |          |
-| Operating system                  |          |
-| Lab computer or your own computer |          |
-| Hours to complete assignment      |          |
+|                                   |              |
+|-----------------------------------|--------------|
+| Name                              | Twidy Kwae   |
+| Operating system                  | Windows 11   |
+| Lab computer or your own computer | Own Computer |
+| Hours to complete assignment      | 15            |
 
 
 # Implementations
