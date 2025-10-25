@@ -32,11 +32,9 @@ public class Pathfinder {
             if (fromNode == null) {
                 this.gCost = 0;
             } else {
-                // computeTravelCost may throw if loc/fromNode.loc out of bounds, but callers ensure bounds
                 this.gCost = fromNode.gCost + terrain.computeTravelCost(fromNode.loc, loc);
             }
 
-            // Defensive: if end is not set yet, don't call computeDistance on null
             if (end == null) {
                 this.fCost = this.gCost; // fallback until end is set
             } else {
@@ -59,7 +57,12 @@ public class Pathfinder {
                     {-1, 0}, // up
                     {1, 0},  // down
                     {0, -1}, // left
-                    {0, 1}   // right
+                    {0, 1}, // right
+                    {-1,-1}, //upleft
+                    {-1,1}, //upright
+                    {1,-1}, //downleft
+                    {1,1} //downright
+
             };
 
             for (int[] d : directions) {
@@ -129,7 +132,7 @@ public class Pathfinder {
             System.out.println(">>> start and end are okay");
 
             int N = terrain.getN();
-            boolean[][] visited = new boolean[N][N]; // <-- track visited positions
+            boolean[][] visited = new boolean[N][N]; //  track visited positions
             PriorityQueue<PFNode> open = new PriorityQueue<>();
             Map<Coord, Float> costSoFar = new HashMap<>();
 
@@ -158,8 +161,8 @@ public class Pathfinder {
                     return;
                 }
 
-                // explore 4-directional neighbors
-                int[][] dirs = {{-1, 0}, {1, 0}, {0, -1}, {0, 1}};
+                // explore 8-directional neighbors
+                int[][] dirs = {{-1, 0}, {1, 0}, {0, -1}, {0, 1}, {-1,-1}, {-1,1}, {1, -1}, {1,1}};
                 for (int[] d : dirs) {
                     int ni = ci + d[0];
                     int nj = cj + d[1];
