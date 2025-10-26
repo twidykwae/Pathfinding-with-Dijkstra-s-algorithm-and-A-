@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9aa4640b-9237-43ec-80ad-674911efe349" name="Changes" comment="Pathfinder implementation">
-      <change beforePath="$PROJECT_DIR$/src/Pathfinder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Pathfinder.java" afterDir="false" />
+    <list default="true" id="9aa4640b-9237-43ec-80ad-674911efe349" name="Changes" comment="Pathfinder implementation with 8 ordinal check">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/readme.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,11 +51,18 @@
     "kotlin-language-version-configured": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Twidy Kwae\IdeaProjects\p04_pathfinding-tkwae\images" />
+      <recent name="C:\Users\Twidy Kwae\IdeaProjects\p04_pathfinding-tkwae\src" />
+      <recent name="C:\Users\Twidy Kwae\IdeaProjects\p04_pathfinding-tkwae\data_ref" />
+    </key>
+  </component>
   <component name="RunManager">
     <configuration name="Interactive Path Finder " type="Application" factoryName="Application">
       <option name="MAIN_CLASS_NAME" value="InteractivePathfinderVisualizer" />
       <module name="p04_pathfinding" />
-      <option name="PROGRAM_PARAMETERS" value="usa1024.png.emap" />
+      <option name="PROGRAM_PARAMETERS" value="maze32_0.png.emap" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -84,12 +92,21 @@
       <option name="project" value="LOCAL" />
       <updated>1761105317063</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Pathfinder implementation with 8 ordinal check">
+      <option name="closed" value="true" />
+      <created>1761431220630</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1761431220630</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Walker implementation" />
     <MESSAGE value="Pathfinder implementation" />
-    <option name="LAST_COMMIT_MESSAGE" value="Pathfinder implementation" />
+    <MESSAGE value="Pathfinder implementation with 8 ordinal check" />
+    <option name="LAST_COMMIT_MESSAGE" value="Pathfinder implementation with 8 ordinal check" />
   </component>
 </project>
